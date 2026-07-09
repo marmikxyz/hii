@@ -1,0 +1,16 @@
+{
+  "name": "QuizVerse",
+  "short_name": "QuizVerse",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#0f172a",
+  "description": "A modern static quiz website for personal practice and learning.",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/Myzp4L6b/x.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ]
+}

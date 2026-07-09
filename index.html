@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A modern, static quiz platform for subject-based challenge tests." />
+    <meta name="theme-color" content="#0f172a" />
+    <title>QuizVerse | Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="manifest" href="manifest.webmanifest" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">Q</span>
+          <span>QuizVerse</span>
+        </a>
+        <nav class="topnav" aria-label="Primary navigation">
+          <a href="index.html" class="active">Home</a>
+          <a href="quiz.html">Quizzes</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="#" class="search-link">Search</a>
+        </nav>
+        <div class="topbar-actions">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+          <button id="back-to-top" class="icon-btn" aria-label="Back to top">↑</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow">Static • Fast • Personalized</div>
+            <h1>Practice smarter with beautifully crafted quizzes.</h1>
+            <p>Explore a growing library of subject tests, switch languages instantly, and review every answer with detailed analysis.</p>
+            <div class="hero-search">
+              <input id="search-input" type="search" placeholder="Search quiz name, subject, category, or difficulty" />
+              <button id="search-button">Search</button>
+            </div>
+            <div class="hero-stats">
+              <article><strong id="stat-quizzes">0</strong><span>Total Quizzes</span></article>
+              <article><strong id="stat-questions">0</strong><span>Total Questions</span></article>
+              <article><strong id="stat-subjects">0</strong><span>Subjects</span></article>
+              <article><strong id="stat-languages">0</strong><span>Languages</span></article>
+            </div>
+          </div>
+          <div class="hero-card glass-panel">
+            <img src="https://i.ibb.co/Myzp4L6b/x.jpg" alt="Quiz preview" />
+            <div class="hero-card-body">
+              <h3>Daily Practice</h3>
+              <p>Boost recall, improve accuracy, and revisit mistakes with elegant review tools.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="filters-panel glass-panel" aria-label="Quiz filters">
+          <div class="filter-group">
+            <label for="subject-filter">Subject</label>
+            <select id="subject-filter"><option value="">All</option></select>
+          </div>
+          <div class="filter-group">
+            <label for="difficulty-filter">Difficulty</label>
+            <select id="difficulty-filter"><option value="">All</option></select>
+          </div>
+          <div class="filter-group">
+            <label for="category-filter">Category</label>
+            <select id="category-filter"><option value="">All</option></select>
+          </div>
+          <div class="filter-group">
+            <label for="language-filter">Language</label>
+            <select id="language-filter"><option value="">All</option></select>
+          </div>
+          <div class="filter-group">
+            <label for="question-count-filter">Question Count</label>
+            <select id="question-count-filter">
+              <option value="">Any</option>
+              <option value="10">10+</option>
+              <option value="20">20+</option>
+              <option value="30">30+</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="sort-filter">Sort</label>
+            <select id="sort-filter">
+              <option value="newest">Newest</option>
+              <option value="oldest">Oldest</option>
+              <option value="az">A-Z</option>
+              <option value="questions">Most Questions</option>
+            </select>
+          </div>
+        </section>
+
+        <section class="section-heading">
+          <h2>Featured Quizzes</h2>
+          <p>Freshly discovered from your repository, instantly available after deployment.</p>
+        </section>
+
+        <section id="quiz-grid" class="quiz-grid" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <p>Built for GitHub + Vercel with static HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="loader" class="loader hidden">
+      <div class="spinner"></div>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/parser.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/filters.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

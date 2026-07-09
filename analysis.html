@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuizVerse | Analysis</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/analysis.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html"><span class="brand-mark">Q</span><span>QuizVerse</span></a>
+        <nav class="topnav">
+          <a href="index.html">Home</a>
+          <a href="quiz.html">Quizzes</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </header>
+      <main class="analysis-page">
+        <section class="glass-panel analysis-toolbar">
+          <input id="analysis-search" type="search" placeholder="Search questions" />
+          <select id="analysis-filter">
+            <option value="all">All</option>
+            <option value="wrong">Only Wrong</option>
+            <option value="correct">Only Correct</option>
+            <option value="skipped">Only Skipped</option>
+            <option value="marked">Only Marked</option>
+          </select>
+        </section>
+        <section id="analysis-list" class="analysis-list"></section>
+      </main>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/analysis.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

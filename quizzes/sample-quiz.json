@@ -1,0 +1,24 @@
+{
+  "title": "General Knowledge Set 1",
+  "description": "A well-rounded starter quiz covering history, science, and geography.",
+  "subject": "General Studies",
+  "category": "GK",
+  "difficulty": "Medium",
+  "duration": 15,
+  "negativeMarks": 0,
+  "language": ["English", "Hindi"],
+  "image": "https://i.ibb.co/Myzp4L6b/x.jpg",
+  "createdAt": "2026-07-09T00:00:00.000Z",
+  "questions": [
+    {"question": "What is the capital of India?", "questionHindi": "भारत की राजधानी क्या है?", "options": ["Delhi", "Mumbai", "Kolkata", "Chennai"], "correctAnswer": "Delhi", "explanation": "Delhi is the capital of India.", "difficulty": "Easy", "marks": 1, "subject": "Geography", "category": "India"},
+    {"question": "Who wrote the national anthem of India?", "questionHindi": "भारत के राष्ट्रगान के लेखक कौन हैं?", "options": ["Rabindranath Tagore", "Bankim Chandra Chatterjee", "Sarojini Naidu", "Subhash Chandra Bose"], "correctAnswer": "Rabindranath Tagore", "explanation": "Rabindranath Tagore wrote Jana Gana Mana.", "difficulty": "Easy", "marks": 1, "subject": "History", "category": "India"},
+    {"question": "What is the largest planet in our solar system?", "questionHindi": "हमारे सौर मंडल का सबसे बड़ा ग्रह कौन सा है?", "options": ["Mars", "Jupiter", "Venus", "Saturn"], "correctAnswer": "Jupiter", "explanation": "Jupiter is the largest planet in our solar system.", "difficulty": "Easy", "marks": 1, "subject": "Science", "category": "Space"},
+    {"question": "Which gas do plants absorb from the atmosphere?", "questionHindi": "पौधे वातावरण से कौन-सी गैस अवशोषित करते हैं?", "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"], "correctAnswer": "Carbon Dioxide", "explanation": "Plants absorb carbon dioxide for photosynthesis.", "difficulty": "Easy", "marks": 1, "subject": "Science", "category": "Biology"},
+    {"question": "Which language is primarily spoken in Brazil?", "questionHindi": "ब्राज़ील में मुख्य रूप से कौन-सी भाषा बोली जाती है?", "options": ["Spanish", "Portuguese", "French", "Italian"], "correctAnswer": "Portuguese", "explanation": "Portuguese is the official language of Brazil.", "difficulty": "Medium", "marks": 1, "subject": "Geography", "category": "World"},
+    {"question": "What is H2O commonly known as?", "questionHindi": "H2O सामान्यतः किस रूप में जाना जाता है?", "options": ["Salt", "Water", "Sugar", "Oxygen"], "correctAnswer": "Water", "explanation": "H2O is the chemical formula for water.", "difficulty": "Easy", "marks": 1, "subject": "Science", "category": "Chemistry"},
+    {"question": "Who discovered gravity?", "questionHindi": "गुरुत्वाकर्षण की खोज किसने की?", "options": ["Albert Einstein", "Isaac Newton", "Nikola Tesla", "Galileo Galilei"], "correctAnswer": "Isaac Newton", "explanation": "Isaac Newton is credited with formulating the law of gravity.", "difficulty": "Medium", "marks": 1, "subject": "Science", "category": "Physics"},
+    {"question": "Which country is known as the Land of the Rising Sun?", "questionHindi": "किस देश को Rising Sun का देश कहा जाता है?", "options": ["China", "Japan", "South Korea", "Thailand"], "correctAnswer": "Japan", "explanation": "Japan is often called the Land of the Rising Sun.", "difficulty": "Easy", "marks": 1, "subject": "Geography", "category": "World"},
+    {"question": "How many continents are there?", "questionHindi": "कितने महाद्वीप हैं?", "options": ["5", "6", "7", "8"], "correctAnswer": "7", "explanation": "There are seven continents on Earth.", "difficulty": "Easy", "marks": 1, "subject": "Geography", "category": "World"},
+    {"question": "What is the longest river in the world?", "questionHindi": "दुनिया की सबसे लंबी नदी कौन-सी है?", "options": ["Amazon", "Nile", "Yangtze", "Mississippi"], "correctAnswer": "Nile", "explanation": "The Nile is generally considered the longest river in the world.", "difficulty": "Medium", "marks": 1, "subject": "Geography", "category": "World"}
+  ]
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuizVerse | Contact</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html"><span class="brand-mark">Q</span><span>QuizVerse</span></a>
+        <nav class="topnav">
+          <a href="index.html">Home</a>
+          <a href="quiz.html">Quizzes</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </header>
+      <main class="content-page">
+        <section class="glass-panel contact-card">
+          <h1>Contact</h1>
+          <p>Reach out for feedback, questions, or collaboration.</p>
+          <div class="contact-list">
+            <a href="mailto:your@email.com">✉️ your@email.com</a>
+            <a href="https://t.me/yourhandle" target="_blank" rel="noreferrer">📣 Telegram</a>
+            <a href="https://github.com/yourname" target="_blank" rel="noreferrer">💻 GitHub</a>
+            <a href="https://instagram.com/yourhandle" target="_blank" rel="noreferrer">📷 Instagram</a>
+          </div>
+          <form class="contact-form">
+            <input type="text" placeholder="Your name" />
+            <input type="email" placeholder="Your email" />
+            <textarea rows="5" placeholder="Your feedback"></textarea>
+            <button class="primary-btn" type="submit">Send Feedback</button>
+          </form>
+          <div class="faq">
+            <h2>FAQ</h2>
+            <details><summary>How do I add a quiz?</summary><p>Upload a JSON, CSV, or TXT quiz file into the quizzes folder and regenerate the manifest.</p></details>
+            <details><summary>Can I use this on Vercel?</summary><p>Yes, it is fully static and deploys effortlessly on Vercel.</p></details>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="js/utils.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

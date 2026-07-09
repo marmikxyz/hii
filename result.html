@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuizVerse | Result</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/result.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html"><span class="brand-mark">Q</span><span>QuizVerse</span></a>
+      </header>
+      <main class="result-page">
+        <section class="glass-panel result-card">
+          <h1>Quiz Completed</h1>
+          <div class="result-summary">
+            <div class="score-ring" id="score-ring"></div>
+            <div class="stats-grid">
+              <div><strong id="score">0</strong><span>Score</span></div>
+              <div><strong id="correct">0</strong><span>Correct</span></div>
+              <div><strong id="wrong">0</strong><span>Wrong</span></div>
+              <div><strong id="skipped">0</strong><span>Skipped</span></div>
+              <div><strong id="accuracy">0%</strong><span>Accuracy</span></div>
+              <div><strong id="percentage">0%</strong><span>Percentage</span></div>
+            </div>
+          </div>
+          <div class="result-metrics">
+            <div><strong id="time-taken">0s</strong><span>Time Taken</span></div>
+            <div><strong id="rank">—</strong><span>Rank</span></div>
+            <div><strong id="message">Keep going!</strong><span>Performance</span></div>
+          </div>
+          <div class="chart-board">
+            <div class="pie-chart" id="pie-chart"></div>
+            <div class="bar-chart" id="bar-chart"></div>
+          </div>
+          <div class="result-actions">
+            <a class="primary-btn" href="analysis.html">Analysis</a>
+            <a class="secondary-btn" href="quiz.html">Review</a>
+            <button class="secondary-btn" id="download-pdf">Download PDF</button>
+            <button class="secondary-btn" id="copy-result">Copy Result</button>
+            <a class="secondary-btn" href="index.html">Back Home</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="js/utils.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/analysis.js"></script>
+  </body>
+</html>

@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-07-09T13:57:23.571Z",
+  "quizzes": [
+    {
+      "id": "sample-quiz",
+      "title": "sample quiz",
+      "description": "Converted from CSV.",
+      "subject": "General",
+      "category": "General",
+      "difficulty": "Medium",
+      "duration": 15,
+      "negativeMarks": 0,
+      "image": "https://i.ibb.co/Myzp4L6b/x.jpg",
+      "questions": 10,
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "file": "quizzes/sample-quiz.csv",
+      "createdAt": "2026-07-09T13:57:23.570Z"
+    },
+    {
+      "id": "general-knowledge-set-1",
+      "title": "General Knowledge Set 1",
+      "description": "A well-rounded starter quiz covering history, science, and geography.",
+      "subject": "General Studies",
+      "category": "GK",
+      "difficulty": "Medium",
+      "duration": 15,
+      "negativeMarks": 0,
+      "image": "https://i.ibb.co/Myzp4L6b/x.jpg",
+      "questions": 10,
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "file": "quizzes/sample-quiz.json",
+      "createdAt": "2026-07-09T00:00:00.000Z"
+    },
+    {
+      "id": "sample-quiz",
+      "title": "sample quiz",
+      "description": "Converted from TXT.",
+      "subject": "General",
+      "category": "General",
+      "difficulty": "Medium",
+      "duration": 15,
+      "negativeMarks": 0,
+      "image": "https://i.ibb.co/Myzp4L6b/x.jpg",
+      "questions": 10,
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "file": "quizzes/sample-quiz.txt",
+      "createdAt": "2026-07-09T13:57:23.571Z"
+    }
+  ]
+}
